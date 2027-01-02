@@ -15,3 +15,5 @@ wandb/
 *.pkl
 *.mp4
 *.sh
+!scripts/train.sh
+!scripts/train_all.sh
